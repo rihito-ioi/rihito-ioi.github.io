@@ -2,7 +2,7 @@
 // Run once a day by .github/workflows/activity.yml, or by hand: node tools/activity.mjs
 import fs from "node:fs";
 
-const REPOS = ["INFINITE-APPROXIMATION", "RIHITOS-JOURNAL", "ALI-IOI.github.io"];   // only these, all public
+const REPOS = ["INFINITE-APPROXIMATION", "RIHITOS-JOURNAL", "rihito-ioi.github.io"];   // only these, all public
 const headers = { accept: "application/vnd.github+json", "user-agent": "site-activity" };
 if (process.env.GITHUB_TOKEN) headers.authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 
@@ -20,7 +20,7 @@ if (process.argv[1] === import.meta.filename) {
   const file = new URL("../data/activity.json", import.meta.url), old = JSON.parse(fs.readFileSync(file, "utf8"));
   const repos = [];
   for (const name of REPOS) {
-    const r = await fetch(`https://api.github.com/repos/ALI-IOI/${name}/commits?per_page=100`, { headers, signal: AbortSignal.timeout(20000) });
+    const r = await fetch(`https://api.github.com/repos/rihito-ioi/${name}/commits?per_page=100`, { headers, signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw new Error(`${name}: GitHub answered ${r.status}`);   // the old file stays
     const now = tidy(name, await r.json()), was = old.repos?.find((x) => x.name === name);
     repos.push(keep(now, was));

@@ -6,7 +6,7 @@ import path from "node:path";
 import { PATHS } from "../js/paths.js";
 import { qrPath } from "./qr.mjs";
 
-const ROOT = path.join(import.meta.dirname, ".."), SITE = "https://ali-ioi.github.io/", CODE = "https://github.com/ALI-IOI/";
+const ROOT = path.join(import.meta.dirname, ".."), SITE = "https://rihito-ioi.github.io/", CODE = "https://github.com/rihito-ioi/";
 const read = (f) => fs.readFileSync(path.join(ROOT, f), "utf8").replaceAll("\r\n", "\n");
 export const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const plain = (html) => html.replace(/<(script|style|svg|pre)\b[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
@@ -159,13 +159,13 @@ function frame(page) {
 <meta name="theme-color" content="#EFE3C6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0908" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="${url}">
-<link rel="me" href="https://github.com/ALI-IOI">
+<link rel="me" href="https://github.com/rihito-ioi">
 <link rel="alternate" type="application/rss+xml" title="Notes by Rihito" href="${root}notes/feed.xml">
 <link rel="icon" href="${root}assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="${root}assets/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="${root}assets/apple-touch-icon.png">
 <meta property="og:type" content="${page.published ? "article" : "website"}">
-<meta property="og:site_name" content="Rihito (ALI-IOI)">
+<meta property="og:site_name" content="Rihito (rihito-ioi)">
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(social)}">
 <meta property="og:description" content="${esc(page.socialDescription ?? page.description)}">
@@ -205,7 +205,7 @@ ${body}
 
 <footer class="foot"><div class="wrap">
   <p>© 2026 Mohammad Ali Gazi (Rihito)</p>
-  <p><a href="${root}credits.html">Credits</a> · <a href="${root}notes/feed.xml">RSS</a> · <a href="https://github.com/ALI-IOI">GitHub</a> · <a href="https://github.com/ALI-IOI/ALI-IOI.github.io">Source of this site</a></p>
+  <p><a href="${root}credits.html">Credits</a> · <a href="${root}notes/feed.xml">RSS</a> · <a href="https://github.com/rihito-ioi">GitHub</a> · <a href="https://github.com/rihito-ioi/rihito-ioi.github.io">Source of this site</a></p>
 </div></footer>
 </body>
 </html>
@@ -239,7 +239,7 @@ out.set("notes/feed.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <channel>
   <title>Notes by Rihito</title>
   <link>${SITE}notes/</link>
-  <description>Short technical notes on the code behind the projects on ali-ioi.github.io.</description>
+  <description>Short technical notes on the code behind the projects on rihito-ioi.github.io.</description>
   <language>en</language>
   <atom:link href="${SITE}notes/feed.xml" rel="self" type="application/rss+xml"/>
 ${notes.map((n) => `  <item>\n    <title>${esc(n.name)}</title>\n    <link>${address(n.file)}</link>\n    <guid isPermaLink="true">${address(n.file)}</guid>\n    <pubDate>${rfc(n.published)}</pubDate>\n    <description>${esc(n.description)}</description>\n  </item>`).join("\n")}

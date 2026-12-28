@@ -24,7 +24,7 @@ test("local links, scripts and pictures point at files and headings that exist",
 });
 
 test("share pictures exist", () => {
-  for (const [file, text] of Object.entries(html)) for (const [, f] of text.matchAll(/og:image" content="https:\/\/ali-ioi\.github\.io\/([^"]+)"/g)) assert.ok(fs.existsSync(path.join(ROOT, f)), `${file}: ${f}`);
+  for (const [file, text] of Object.entries(html)) for (const [, f] of text.matchAll(/og:image" content="https:\/\/rihito-ioi\.github\.io\/([^"]+)"/g)) assert.ok(fs.existsSync(path.join(ROOT, f)), `${file}: ${f}`);
 });
 
 test("every page has a strict security policy and no inline script or style", () => {
@@ -38,7 +38,7 @@ test("every page has a strict security policy and no inline script or style", ()
 
 test("reading paths and the QR code", () => {
   for (const p of Object.values(PATHS)) for (const [f] of p.pages) assert.ok(html[f], f);
-  assert.equal(qrMatrix("https://ali-ioi.github.io/").length, 25);
+  assert.equal(qrMatrix("https://rihito-ioi.github.io/").length, 29);
 });
 
 test("the plot's curves: circles for y = cx, and the ellipse x² + 2y² = 4.25 for y = cx²", () => {

@@ -68,7 +68,7 @@ const ACTIONS = {
   "cv.html": async (page) => { assert.ok(await page.isVisible("#print")); const pdf = await page.pdf({ preferCSSPageSize: true }); assert.equal((pdf.toString("latin1").match(/\/Type\s*\/Page\b/g) ?? []).length, 1, "the CV prints on one page"); },
 };
 
-const PAGES = [...fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").matchAll(/<loc>https:\/\/ali-ioi\.github\.io\/(.*?)<\/loc>/g)].map((m) => m[1]).concat("search.html", "404.html", "no-such-page");
+const PAGES = [...fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8").matchAll(/<loc>https:\/\/rihito-ioi\.github\.io\/(.*?)<\/loc>/g)].map((m) => m[1]).concat("search.html", "404.html", "no-such-page");
 const browser = await chromium.launch({ args: ["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"] });
 let failed = 0, count = 0;
 const jobs = [];

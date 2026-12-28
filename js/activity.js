@@ -12,12 +12,12 @@ async function show() {
   say(`Read from GitHub on ${day(data.generated)}.`);
   $("repos").append(...data.repos.filter((x) => REPO.test(x.name)).map((x) => {
     const box = el("section"), h = el("h2"), a = el("a", x.name), list = el("ul");
-    a.href = `https://github.com/ALI-IOI/${x.name}`; h.append(a);
+    a.href = `https://github.com/rihito-ioi/${x.name}`; h.append(a);
     list.append(...x.commits.filter((c) => SHA.test(c.sha)).map((c) => {
       const li = el("li"), link = el("a", c.message);
-      link.href = `https://github.com/ALI-IOI/${x.name}/commit/${c.sha}`; li.append(link, ` ${day(c.date)}`); return li;
+      link.href = `https://github.com/rihito-ioi/${x.name}/commit/${c.sha}`; li.append(link, ` ${day(c.date)}`); return li;
     }));
     box.append(h, list); return box;
   }));
 }
-show().catch(() => say("The list could not be loaded. The commits are on github.com/ALI-IOI."));
+show().catch(() => say("The list could not be loaded. The commits are on github.com/rihito-ioi."));

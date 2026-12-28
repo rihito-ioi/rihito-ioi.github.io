@@ -1,13 +1,13 @@
-# ali-ioi.github.io
+# rihito-ioi.github.io
 
-Portfolio of Mohammad Ali Gazi (Rihito, ALI-IOI), served by GitHub Pages: https://ali-ioi.github.io/
+Portfolio of Mohammad Ali Gazi (Rihito, rihito-ioi), served by GitHub Pages: https://rihito-ioi.github.io/
 
 ![The portfolio's social card: the name beside a coverless grimoire, its leaves fanned into a full ring](assets/og-image.png)
 
 | Project | Live | Source |
 |---|---|---|
-| Infinite Approximation (orthogonal trajectories, C++ / WebAssembly) | [site](https://ali-ioi.github.io/INFINITE-APPROXIMATION/) | [repo](https://github.com/ALI-IOI/INFINITE-APPROXIMATION) |
-| Rihito's Journal (robotics tracker, JavaScript) | [site](https://ali-ioi.github.io/RIHITOS-JOURNAL/) | [repo](https://github.com/ALI-IOI/RIHITOS-JOURNAL) |
+| Infinite Approximation (orthogonal trajectories, C++ / WebAssembly) | [site](https://rihito-ioi.github.io/INFINITE-APPROXIMATION/) | [repo](https://github.com/rihito-ioi/INFINITE-APPROXIMATION) |
+| Rihito's Journal (robotics tracker, JavaScript) | [site](https://rihito-ioi.github.io/RIHITOS-JOURNAL/) | [repo](https://github.com/rihito-ioi/RIHITOS-JOURNAL) |
 
 ## What is on it
 
