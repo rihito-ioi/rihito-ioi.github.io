@@ -8,7 +8,7 @@
   <p class="num">Chapter II</p>
   <h1>Infinite Approximation</h1>
   <p class="lead">Type a family of curves, such as <code>y = c x^2</code>, and see the curves that cross every one of them at right angles. The mathematics is C++ compiled to WebAssembly. JavaScript reads the boxes and draws.</p>
-  <p class="row"><a class="btn" href="https://ali-ioi.github.io/INFINITE-APPROXIMATION/">Solve a family</a><a class="btn btn--line" href="https://github.com/ALI-IOI/INFINITE-APPROXIMATION">Read the source</a><a class="btn btn--line" href="{root}workshop/trees.html">Step through its parser</a></p>
+  <p class="row"><a class="btn" href="https://rihito-ioi.github.io/INFINITE-APPROXIMATION/">Solve a family</a><a class="btn btn--line" href="https://github.com/rihito-ioi/INFINITE-APPROXIMATION">Read the source</a><a class="btn btn--line" href="{root}workshop/trees.html">Step through its parser</a></p>
 </header>
 
 <section>
@@ -56,14 +56,14 @@
 <section>
 <h2>The hard bug</h2>
 <p>The tool promises a check, and the check itself was weak. It multiplied the two slopes and accepted anything within 0.1 of −1. Near a vertical line slopes grow without limit, so it left out every slope over 5. And the version labelled exact compared the family with the equation that had just been made from it, which can only agree.</p>
-<p>Commit <a href="https://github.com/ALI-IOI/INFINITE-APPROXIMATION/commit/cfcb9e4c5c62b0e4d64ec0bdcbc1040112b2767c"><code>cfcb9e4</code></a> measures the angle between the two directions, which works for vertical lines too. The limit is now 0.02, about 1.1°. “Exact” is said only about a closed form.</p>
+<p>Commit <a href="https://github.com/rihito-ioi/INFINITE-APPROXIMATION/commit/cfcb9e4c5c62b0e4d64ec0bdcbc1040112b2767c"><code>cfcb9e4</code></a> measures the angle between the two directions, which works for vertical lines too. The limit is now 0.02, about 1.1°. “Exact” is said only about a closed form.</p>
 <!--code inf-angle-->
 <p>The note <a href="{root}notes/measuring-a-right-angle.html">Measuring a right angle</a> goes through the reasoning.</p>
 </section>
 
 <section>
 <h2>Results</h2>
-<p>Built from the public code at commit <a href="https://github.com/ALI-IOI/INFINITE-APPROXIMATION/tree/589e88a6c45c4b00e10266498aa3b25302ec3660"><code>589e88a</code></a> and run on 22 December 2026 on the machine described on the <a href="{root}workshop/benchmarks.html">benchmarks page</a>.</p>
+<p>Built from the public code at commit <a href="https://github.com/rihito-ioi/INFINITE-APPROXIMATION/tree/589e88a6c45c4b00e10266498aa3b25302ec3660"><code>589e88a</code></a> and run on 22 December 2026 on the machine described on the <a href="{root}workshop/benchmarks.html">benchmarks page</a>.</p>
 <dl class="results">
 <div><dt>Native checks passed</dt><dd>84 of 84</dd></div>
 <div><dt>C++ source</dt><dd>3,096 lines</dd></div>

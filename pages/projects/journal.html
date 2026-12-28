@@ -8,7 +8,7 @@
   <p class="num">Chapter III</p>
   <h1>Rihito’s Journal</h1>
   <p class="lead">My plan, Flight Path 2029, runs from a first Arduino to ROS 2, drones and a research Masters. The journal holds its phases, deadlines and parts, and what I have finished. It is an app in plain JavaScript with no framework.</p>
-  <p class="row"><a class="btn" href="https://ali-ioi.github.io/RIHITOS-JOURNAL/">Open the journal</a><a class="btn btn--line" href="https://github.com/ALI-IOI/RIHITOS-JOURNAL">Read the source</a></p>
+  <p class="row"><a class="btn" href="https://rihito-ioi.github.io/RIHITOS-JOURNAL/">Open the journal</a><a class="btn btn--line" href="https://github.com/rihito-ioi/RIHITOS-JOURNAL">Read the source</a></p>
 </header>
 
 <section>
@@ -18,7 +18,7 @@
 
 <section>
 <h2>How it works</h2>
-<p>Dates, targets and items live in <a href="https://github.com/ALI-IOI/RIHITOS-JOURNAL/blob/e1c1c5af1082e30256ce4c51d768ddbdb18f4729/data/journal.js">one data file</a>. The app reads it and draws every page from it. Changes made in the app’s Console are saved in the browser, on top of the file.</p>
+<p>Dates, targets and items live in <a href="https://github.com/rihito-ioi/RIHITOS-JOURNAL/blob/e1c1c5af1082e30256ce4c51d768ddbdb18f4729/data/journal.js">one data file</a>. The app reads it and draws every page from it. Changes made in the app’s Console are saved in the browser, on top of the file.</p>
 <p>To move progress between devices, the app can write to a private GitHub Gist that the owner sets up. Each item carries the time it last changed, and the newer one wins, item by item. A script also packs the whole journal into a single file that works offline.</p>
 </section>
 
@@ -49,12 +49,12 @@
 <p>Sync read the Gist when the app started and wrote to it after each change. If that first read failed, for example on a bad connection, the app carried on with what it had. The next edit then wrote the old local copy over newer progress from another device.</p>
 <p>The fix is one flag. Until the Gist has been read, a change triggers a read, and the write follows from that.</p>
 <!--code log-push-->
-<p>The commit is <a href="https://github.com/ALI-IOI/RIHITOS-JOURNAL/commit/2dba363345a3c215448ee173f29d67c93617077c"><code>2dba363</code></a>. Four tests cover it, the failed first read among them.</p>
+<p>The commit is <a href="https://github.com/rihito-ioi/RIHITOS-JOURNAL/commit/2dba363345a3c215448ee173f29d67c93617077c"><code>2dba363</code></a>. Four tests cover it, the failed first read among them.</p>
 </section>
 
 <section>
 <h2>Results</h2>
-<p>From the public code at commit <a href="https://github.com/ALI-IOI/RIHITOS-JOURNAL/tree/e1c1c5af1082e30256ce4c51d768ddbdb18f4729"><code>e1c1c5a</code></a>, tested on 22 December 2026 on the machine described on the <a href="{root}workshop/benchmarks.html">benchmarks page</a>.</p>
+<p>From the public code at commit <a href="https://github.com/rihito-ioi/RIHITOS-JOURNAL/tree/e1c1c5af1082e30256ce4c51d768ddbdb18f4729"><code>e1c1c5a</code></a>, tested on 22 December 2026 on the machine described on the <a href="{root}workshop/benchmarks.html">benchmarks page</a>.</p>
 <dl class="results">
 <div><dt>Tests passed</dt><dd>16 of 16</dd></div>
 <div><dt>App script, compressed</dt><dd>50 kB</dd></div>

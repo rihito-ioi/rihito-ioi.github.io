@@ -45,7 +45,7 @@ export function mount(box) {
   const drawFamily = () => {
     const f = FAMILIES[pick.value];
     fam.replaceChildren(...f.seeds.map(([x, y]) => svg("path", { class: "fam", d: path(trace(f.tangent, x, y, .03)) })));
-    more.href = `https://ali-ioi.github.io/INFINITE-APPROXIMATION/#type=${f.eq.startsWith("y=") ? "explicit" : "implicit"}&eq=${encodeURIComponent(f.eq)}`;
+    more.href = `https://rihito-ioi.github.io/INFINITE-APPROXIMATION/#type=${f.eq.startsWith("y=") ? "explicit" : "implicit"}&eq=${encodeURIComponent(f.eq)}`;
     drawCross();
   };
   const drawCross = () => {

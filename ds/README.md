@@ -1,6 +1,6 @@
 # Rihito design system
 
-One stylesheet shared by every ALI-IOI project site. Direction: "engineering notebook" (paper, ink, graph grid, serif for reading, mono for labels and code).
+One stylesheet shared by every rihito-ioi project site. Direction: "engineering notebook" (paper, ink, graph grid, serif for reading, mono for labels and code).
 
 - `rihito.css`: tokens, light and dark themes, base styles, shared header and footer, buttons, fields, cards, tags, notes.
 - `fonts/`: Newsreader and JetBrains Mono, Latin subsets as WOFF2, SIL Open Font License 1.1 (`OFL-*.txt`).
@@ -19,6 +19,6 @@ One stylesheet shared by every ALI-IOI project site. Direction: "engineering not
 Dark mode follows the operating system. Set `data-theme="light"` or `data-theme="dark"` on `<html>` to force one.
 
 ## Rules
-- Edit only the copy in `ALI-IOI.github.io/ds/`, then run `sync.ps1`.
+- Edit only the copy in `rihito-ioi.github.io/ds/`, then run `sync.ps1`.
 - Text colours must keep 4.5:1 contrast; borders and focus rings 3:1. The ratios are listed at the top of `rihito.css`.
 - Classes are prefixed `r-` so they never clash with a project's own CSS.

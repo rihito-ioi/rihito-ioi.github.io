@@ -19,7 +19,7 @@ for (const f of pages) {
     div { width: 620px; padding-left: 70px; } p { font: 30px/1.3 E; margin: 0; color: #c79a2e; } p + h1 + p { color: #bbae99; }
     h1 { font: 400 86px/1.05 U; margin: 14px 0 26px; text-wrap: balance; } h1 span { white-space: nowrap; }</style><div><p></p><h1></h1><p></p></div>`);
   await page.evaluate(async ([top, title]) => {
-    const [a, h, b] = document.querySelector("div").children; a.textContent = top; title.split(" ").forEach((w, i) => { const s = document.createElement("span"); s.textContent = w; h.append(i ? " " : "", s); }); b.textContent = "Mohammad Ali Gazi, ali-ioi.github.io";
+    const [a, h, b] = document.querySelector("div").children; a.textContent = top; title.split(" ").forEach((w, i) => { const s = document.createElement("span"); s.textContent = w; h.append(i ? " " : "", s); }); b.textContent = "Mohammad Ali Gazi, rihito-ioi.github.io";
     await document.fonts.ready; await new Promise((ok) => { const i = new Image(); i.onload = i.onerror = ok; i.src = "assets/grimoire-night.webp"; });
   }, [kind(f), name]);
   await page.screenshot({ path: path.join(OUT, `${f.replace(/\.html$/, "").replaceAll("/", "-")}.jpg`), type: "jpeg", quality: 82 });

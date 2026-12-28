@@ -8,7 +8,7 @@ permissions: {}
 concurrency: recent-work
 jobs:
   update:
-    if: github.repository == 'ALI-IOI/ALI-IOI.github.io' && github.ref == 'refs/heads/main'
+    if: github.repository == 'rihito-ioi/rihito-ioi.github.io' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
