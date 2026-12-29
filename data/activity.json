@@ -1,9 +1,19 @@
 {
- "generated": "2026-12-23T09:59:58.257Z",
+ "generated": "2026-12-29T10:58:52.188Z",
  "repos": [
   {
    "name": "INFINITE-APPROXIMATION",
    "commits": [
+    {
+     "sha": "7b7d760d7a5635bf1bf72300005cbf7d9bb64e3e",
+     "date": "2026-12-28T14:03:12Z",
+     "message": "Merge pull request #5 from rihito-ioi/rename-rihito-ioi"
+    },
+    {
+     "sha": "aabd4abca7710b5e5f5107a14ff8a48a78664fd8",
+     "date": "2026-12-28T13:59:50Z",
+     "message": "Use the account's new address, rihito-ioi"
+    },
     {
      "sha": "addbcf3d208a5e2c7c905e1515803e278a822708",
      "date": "2026-12-22T15:36:13Z",
@@ -23,22 +33,22 @@
      "sha": "90ee28f81fe1331204eee42210c4c1027da92708",
      "date": "2026-12-22T14:13:57Z",
      "message": "Notebook: a change keeps what another tab saved, and the page follows other tabs"
-    },
-    {
-     "sha": "25bd6db534247d2fe469c66074589e349c1d7382",
-     "date": "2026-12-22T14:13:56Z",
-     "message": "Engine: envelopes with cusps and double zeros are found and singular points left out; |x| can be typed; an answer with extra curves is not c"
-    },
-    {
-     "sha": "4915426d8cc2296e07ec2329cb3bf3418312f3d7",
-     "date": "2026-12-22T13:44:27Z",
-     "message": "Update vite to 8.4.5 (security fix in its development server) and rebuild the 3D bundle"
     }
    ]
   },
   {
    "name": "RIHITOS-JOURNAL",
    "commits": [
+    {
+     "sha": "ab8880ef1acec580180cb7ab7aea1354eb29f325",
+     "date": "2026-12-28T14:03:19Z",
+     "message": "Merge pull request #6 from rihito-ioi/rename-rihito-ioi"
+    },
+    {
+     "sha": "1f581cee0eff0ca5b509644201aaa68c0716395f",
+     "date": "2026-12-28T13:59:51Z",
+     "message": "Use the account's new address, rihito-ioi"
+    },
     {
      "sha": "5d4513c26a365a4295723f2518c4294f6e23e8ca",
      "date": "2026-12-22T15:56:43Z",
@@ -58,22 +68,22 @@
      "sha": "643a780707ee78845ccce590d25b44d49855e4b0",
      "date": "2026-12-22T15:28:43Z",
      "message": "The QR panel works offline, and goes away when it can't be drawn"
-    },
-    {
-     "sha": "140a947142bc080e6c3bc0df350926a53013d25d",
-     "date": "2026-12-22T15:02:29Z",
-     "message": "Pass it on: an animated QR code; larger touch targets on tablets"
-    },
-    {
-     "sha": "c668f09dbc1512aef84ba6c04ec607a9d7eaf0e8",
-     "date": "2026-12-22T13:48:49Z",
-     "message": "Fix what the review found: weather hours, session-only token, lost sync edits, battery readings, serial names, DOIs, offline versions, licen"
     }
    ]
   },
   {
    "name": "rihito-ioi.github.io",
    "commits": [
+    {
+     "sha": "3c2212a17cac15bd1446b6bcb8ceb770ed069e1a",
+     "date": "2026-12-28T14:03:06Z",
+     "message": "Merge pull request #6 from rihito-ioi/rename-rihito-ioi"
+    },
+    {
+     "sha": "7200fca5152e943338aa23859de9549aef5eaa53",
+     "date": "2026-12-28T13:59:48Z",
+     "message": "Use the account's new address, rihito-ioi"
+    },
     {
      "sha": "59b805c5b21d61d5914a06721897876b0352abd5",
      "date": "2026-12-23T04:25:54Z",
@@ -93,16 +103,6 @@
      "sha": "5d9c785075a42079b33bc98d7c8eb01f6a1aa794",
      "date": "2026-12-22T15:36:12Z",
      "message": "Merge pull request #4 from ALI-IOI/expand/2026-12"
-    },
-    {
-     "sha": "f59f4e5e92f336539542f96a4226617677649eae",
-     "date": "2026-12-22T15:28:43Z",
-     "message": "Pinch to zoom works over the book too"
-    },
-    {
-     "sha": "80fb4eaa0c3fb5efc51e8c6541934ea242b01525",
-     "date": "2026-12-22T15:12:04Z",
-     "message": "The grimoire is a coverless ring of leaves: gilt and a drawn dial by day, charred, red and torn by night"
     }
    ]
   }
